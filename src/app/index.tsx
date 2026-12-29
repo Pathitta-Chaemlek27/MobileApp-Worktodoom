@@ -1,17 +1,23 @@
 import { Text, View, StyleSheet, Pressable } from "react-native";
 import { Link } from "expo-router";
+import { Student } from '@/types';
 
 export default function Index() {
   return (
     <View style={styles.container}>
       <Link href="/profile" asChild>
       <Pressable>
-        <text>Profile</text>
+        <Text>Profile</Text>
       </Pressable>
       </Link>
       <Link href="/students">
       <Pressable>
-        <text>Profile</text>
+        <Text>Student</Text>
+      </Pressable>
+      </Link>
+       <Link href="/tasks">
+      <Pressable>
+        <Text>Tasks</Text>
       </Pressable>
       </Link>
     </View>
